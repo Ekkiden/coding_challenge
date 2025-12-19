@@ -1,0 +1,32 @@
+{
+  "load": 50,
+  "fuels": {
+    "gas(euro/MWh)": 13.4,
+    "kerosine(euro/MWh)": 50.8,
+    "co2(euro/ton)": 20,
+    "wind(%)": 0
+  },
+  "powerplants": [
+    {
+      "name": "plantA",
+      "type": "gasfired",
+      "efficiency": 0.53,
+      "pmin": 100,
+      "pmax": 200
+    },
+    {
+      "name": "plantB",
+      "type": "gasfired",
+      "efficiency": 0.37,
+      "pmin": 40,
+      "pmax": 100
+    },
+    {
+      "name": "plantC",
+      "type": "turbojet",
+      "efficiency": 0.3,
+      "pmin": 0,
+      "pmax": 50
+    }
+  ]
+}
